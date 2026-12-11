@@ -1,0 +1,17 @@
+id,type,question,reference_answer,page
+Q1,in_scope,What time does the library close on Saturdays?,The library is open from 9:00 am to 6:00 pm on Saturdays.,1
+Q2,in_scope,How many books can a postgraduate student borrow at once?,Postgraduate students may borrow up to 6 books at a time.,1
+Q3,in_scope,How many times can I renew a book?,A book can be renewed twice if no other student has reserved it.,2
+Q4,in_scope,What happens if I lose a library book?,The student must pay twice the current price of the book plus a processing charge of Rs 100.,2
+Q5,in_scope,Which tool is used to check project reports for plagiarism?,Plagiarism checks are done with the Turnitin tool; up to 3 drafts per semester.,3
+Q6,in_scope,What is the name of the campus Wi-Fi network?,The campus Wi-Fi network is named NIT-Secure.,4
+Q7,in_scope,What happens to my internet speed after I use 5 GB in a day?,After the 5 GB daily limit the speed drops to 1 Mbps until midnight.,4
+Q8,in_scope,Which lab has GPUs and how long can I book it each day?,Lab C has 40 workstations with NVIDIA RTX GPUs; GPU slots are limited to 4 hours per day.,5
+Q9,in_scope,How much does colour printing cost?,Colour printing costs Rs 10 per page.,6
+Q10,in_scope,How long does my campus email stay active after I graduate?,Campus email accounts stay active for 6 months after graduation.,7
+Q11,in_scope,What is the penalty for installing cracked software?,Installing pirated or cracked software is a disciplinary offence with a fine of Rs 5000.,8
+Q12,in_scope,How long can a group study room be booked for?,A study room can be booked for a maximum of 2 hours per booking and at most 2 bookings per week.,9
+Q13,in_scope,Whom do I call if the network goes down at night?,Call the IT duty officer at extension 2200 available until 10:00 pm every day.,10
+X1,out_of_scope,What is the hostel mess fee for one semester?,,
+X2,out_of_scope,Who is the director of the institute?,,
+X3,out_of_scope,What is the average placement package for computer science students?,,
